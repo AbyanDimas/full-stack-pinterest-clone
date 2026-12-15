@@ -13,7 +13,7 @@
   "dependencies": {
     "@tanstack/react-query": "^5.108.7",
     "axios": "^1.22.0",
-    "emoji-picker-react": "^5.1.4",
+    "emoji-picker-react": "^5.1.5",
     "react": "^19.2.7",
     "react-colorful": "^5.9.0",
     "react-dom": "^19.3.1",
